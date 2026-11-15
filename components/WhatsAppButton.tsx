@@ -3,12 +3,6 @@
 import type { SiteContent } from "@/lib/content/types";
 import { contact } from "@/lib/content";
 
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
 export default function WhatsAppButton({ content }: { content: SiteContent }) {
   const { label, ariaLabel, message } = content.whatsappCta;
   const href = `${contact.whatsappHref}?text=${encodeURIComponent(message)}`;
@@ -19,7 +13,7 @@ export default function WhatsAppButton({ content }: { content: SiteContent }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel}
-      onClick={() => window.gtag?.("event", "whatsapp_click", { cta: "floating_audit" })}
+      data-cta="floating_audit"
       className="group fixed bottom-5 end-5 z-50 flex items-center gap-2.5 rounded-full bg-[#25D366] p-3.5 text-white shadow-[0_14px_36px_-10px_rgba(37,211,102,0.75)] transition-transform hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:bottom-6 sm:end-6 sm:py-3 sm:pe-5 sm:ps-3.5"
     >
       <span className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366] opacity-30 motion-reduce:hidden" />

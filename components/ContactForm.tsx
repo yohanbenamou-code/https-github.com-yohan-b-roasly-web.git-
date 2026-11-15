@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import type { SiteContent } from "@/lib/content/types";
 import { contact } from "@/lib/content";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "sending" | "success" | "error";
 
@@ -25,6 +26,9 @@ export default function ContactForm({ content }: { content: SiteContent }) {
     const formData = new FormData(formEl);
     formData.append("access_key", WEB3FORMS_ACCESS_KEY);
     formData.append("subject", "Nouveau lead Roasly");
+    // Shown in the notification email, so each lead can be tied to the page that produced it.
+    formData.append("page", window.location.href);
+    formData.append("referrer", document.referrer || "direct");
 
     try {
       const res = await fetch("https://api.web3forms.com/submit", {
@@ -35,11 +39,14 @@ export default function ContactForm({ content }: { content: SiteContent }) {
       if (data.success) {
         setStatus("success");
         formEl.reset();
+        trackEvent("generate_lead", { form_id: "contact", method: "form" });
       } else {
         setStatus("error");
+        trackEvent("generate_lead_error", { form_id: "contact" });
       }
     } catch {
       setStatus("error");
+      trackEvent("generate_lead_error", { form_id: "contact" });
     }
   }
 
