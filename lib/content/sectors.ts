@@ -33,6 +33,28 @@ export const sectorEntries: SectorEntry[] = [
     caseId: "clinique-dentaire",
   },
   {
+    href: "marketing-digital-sante",
+    name: "Médecins et thérapeutes",
+    market: "Israël",
+    blurb:
+      "Kinés, psychologues, médecins : des rendez-vous de patients francophones, avec des annonces sobres qui respectent les règles de santé des plateformes.",
+    caseId: "clinique-dentaire",
+  },
+  {
+    href: "marketing-digital-experts-comptables",
+    name: "Experts-comptables et conseil fiscal",
+    market: "Israël",
+    blurb:
+      "Des demandes d'entrepreneurs et d'indépendants francophones, captées au moment où ils cherchent un comptable qui parle leur langue.",
+  },
+  {
+    href: "marketing-digital-coachs-formateurs",
+    name: "Coachs, formateurs et bien-être",
+    market: "Israël",
+    blurb:
+      "Séances, ateliers et formations : un parcours en deux temps, d'une première étape gratuite à l'offre payante, avec du contenu testé en continu.",
+  },
+  {
     href: "marketing-digital-traiteurs",
     name: "Traiteurs et événementiel",
     market: "Israël",

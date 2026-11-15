@@ -11,7 +11,7 @@ import Footer from "@/components/Footer";
 const path = "secteurs";
 const title = "Marketing digital par secteur en Israël | Roasly";
 const description =
-  "Marketing digital par secteur : avocats, immobilier, dentistes, traiteurs, génération de leads et énergie pour la France. Choisissez votre métier.";
+  "Marketing digital par secteur en Israël : avocats, immobilier, santé, comptables, coachs, traiteurs et leads. Choisissez votre métier.";
 
 export async function generateMetadata({
   params,
