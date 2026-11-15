@@ -214,4 +214,46 @@ export const resourceArticles: ResourceArticle[] = [
     ],
     relatedLinks: ["generation-de-leads", "cas-clients", "marketing-digital-tel-aviv"],
   },
+  {
+    slug: "premiers-clients-israel-francophone",
+    title: "Trouver ses premiers clients en Israël quand on est francophone",
+    metaDescription:
+      "Comment un entrepreneur francophone trouve ses premiers clients en Israël : choisir sa clientèle, la langue, les premiers canaux et ce qu'il faut mesurer.",
+    publishedDate: "2026-11-15",
+    intro:
+      "Vous venez de lancer votre activité en Israël, votre réseau est encore petit et vous parlez français avant l'hébreu. Voici une méthode simple pour trouver vos premiers clients sans disperser votre budget.",
+    body: [
+      {
+        heading: "Choisir une clientèle avant de choisir un canal",
+        paragraphs: [
+          "Avant de lancer une publicité, décidez qui vous voulez servir : la communauté francophone, une clientèle hébréophone, ou les deux. Chaque choix change la langue, le message et les canaux. Commencer par un seul public vous évite de diluer vos efforts et vous donne un résultat lisible.",
+        ],
+      },
+      {
+        heading: "Commencer là où l'on vous cherche déjà",
+        paragraphs: [
+          "Pour un service local, votre fiche Google Business Profile et quelques recherches précises (métier, ville, « en français ») captent des clients prêts à appeler. C'est souvent la dépense la plus rentable au départ, parce que la demande existe déjà et que vous n'avez pas à la créer.",
+        ],
+      },
+      {
+        heading: "Faire jouer le réseau francophone, sans en dépendre",
+        paragraphs: [
+          "Les groupes et associations francophones, les recommandations et les partenaires (comptables, avocats, agents immobiliers) sont de vraies sources de clients. Elles sont aussi irrégulières : utiles pour démarrer, rarement suffisantes pour croître. Une publicité régulière lisse les creux entre deux recommandations.",
+        ],
+      },
+      {
+        heading: "Ajouter l'hébreu quand le français plafonne",
+        paragraphs: [
+          "La communauté francophone est un excellent point de départ, mais elle reste un marché limité. Quand vos campagnes en français tournent bien, une landing page et des annonces en hébreu ouvrent une clientèle bien plus large. On les teste à part, pour comparer ce que chaque langue produit.",
+        ],
+      },
+      {
+        heading: "Mesurer dès le premier shekel",
+        paragraphs: [
+          "Notez d'où vient chaque contact et combien il vous coûte. Une simple feuille de suivi, ou un CRM, suffit. C'est ce suivi qui vous dira quoi continuer, quoi couper et quand changer de canal.",
+        ],
+      },
+    ],
+    relatedLinks: ["secteurs", "generation-de-leads", "publicite-en-hebreu", "marketing-digital-tel-aviv"],
+  },
 ];

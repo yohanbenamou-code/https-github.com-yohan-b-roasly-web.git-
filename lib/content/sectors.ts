@@ -55,6 +55,20 @@ export const sectorEntries: SectorEntry[] = [
       "Séances, ateliers et formations : un parcours en deux temps, d'une première étape gratuite à l'offre payante, avec du contenu testé en continu.",
   },
   {
+    href: "marketing-digital-artisans",
+    name: "Artisans et services locaux",
+    market: "Israël",
+    blurb:
+      "Rénovation, dépannage, déménagement : des demandes de devis de quartier, avec une fiche Google solide, WhatsApp et des campagnes coupées quand le planning est plein.",
+  },
+  {
+    href: "marketing-digital-saas",
+    name: "SaaS et startups",
+    market: "Israël",
+    blurb:
+      "Des demandes de démo qualifiées avec Google Ads et LinkedIn Ads, mesurées jusqu'au client gagné plutôt qu'au clic.",
+  },
+  {
     href: "marketing-digital-traiteurs",
     name: "Traiteurs et événementiel",
     market: "Israël",

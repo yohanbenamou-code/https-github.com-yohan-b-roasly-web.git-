@@ -127,6 +127,9 @@ export default async function LocaleLayout({
           "Marketing digital pour médecins et thérapeutes",
           "Marketing digital pour experts-comptables",
           "Marketing digital pour coachs et formateurs",
+          "Marketing digital pour artisans et services locaux",
+          "Marketing digital pour SaaS et startups",
+          "Publicité en hébreu pour entrepreneurs francophones",
         ],
         founder: {
           "@type": "Person",

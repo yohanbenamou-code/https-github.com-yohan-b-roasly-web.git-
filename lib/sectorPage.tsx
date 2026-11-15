@@ -16,12 +16,15 @@ export function createSectorPage({
   area,
   areaType = "Country",
   serviceType,
+  parent = sectorsHub,
 }: {
   path: string;
   content: Partial<Record<Locale, LandingContent>>;
   area: string;
   areaType?: "City" | "Country";
   serviceType: string;
+  /** Breadcrumb parent; pass null for pages that are not a sector. */
+  parent?: { name: string; path: string } | null;
 }) {
   async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const locale = (await params).locale;
@@ -58,7 +61,7 @@ export function createSectorPage({
         areaType={areaType}
         serviceType={serviceType}
         currentPath={path}
-        parent={sectorsHub}
+        parent={parent ?? undefined}
       />
     );
   }
