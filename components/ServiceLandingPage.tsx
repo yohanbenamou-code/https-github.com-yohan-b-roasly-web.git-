@@ -3,6 +3,7 @@ import type { SiteContent } from "@/lib/content/types";
 import type { LandingContent } from "@/lib/content/landingTypes";
 import { siteUrl, type Locale } from "@/lib/i18n";
 import { serviceLinks, relatedLabel, groupServiceLinks } from "@/lib/content/serviceLinks";
+import { resourceArticles } from "@/lib/content/resources";
 
 import Header from "@/components/Header";
 import Stats from "@/components/Stats";
@@ -82,6 +83,10 @@ export default function ServiceLandingPage({
     locale,
     serviceLinks[locale].filter((link) => link.href !== currentPath)
   );
+  const guides =
+    locale === "fr"
+      ? resourceArticles.filter((article) => article.relatedLinks?.includes(currentPath)).slice(0, 3)
+      : [];
   const cases = (landing.caseStudyIds ?? [])
     .map((id) => content.caseStudies.items.find((item) => item.id === id))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
@@ -285,6 +290,26 @@ export default function ServiceLandingPage({
         {landing.showEstimator !== false && <Estimator content={content} locale={locale} />}
 
         <LandingFaq items={landing.faq} />
+
+        {guides.length > 0 && (
+          <section className="border-t border-ink/10 bg-paper">
+            <div className="mx-auto max-w-3xl px-6 py-14">
+              <h2 className="font-display text-2xl font-bold">Guides pratiques</h2>
+              <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+                {guides.map((guide) => (
+                  <li key={guide.slug}>
+                    <Link
+                      href={`/${locale}/ressources/${guide.slug}`}
+                      className="block h-full rounded-card border border-ink/10 bg-paper-raised p-5 transition-colors hover:border-blue/40"
+                    >
+                      <span className="font-display text-sm font-bold leading-snug text-ink">{guide.title}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
         <section className="bg-paper-raised">
           <div className="mx-auto max-w-3xl px-6 py-12">

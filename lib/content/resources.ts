@@ -39,6 +39,7 @@ export const resourceArticles: ResourceArticle[] = [
         ],
       },
     ],
+    relatedLinks: ["generation-de-leads", "marketing-digital-tel-aviv"],
   },
   {
     slug: "delai-premiers-resultats-publicite-israel",
@@ -68,6 +69,7 @@ export const resourceArticles: ResourceArticle[] = [
         ],
       },
     ],
+    relatedLinks: ["generation-de-leads", "cas-clients"],
   },
   {
     slug: "agence-freelance-ou-interne-israel",
@@ -98,6 +100,7 @@ export const resourceArticles: ResourceArticle[] = [
         ],
       },
     ],
+    relatedLinks: ["secteurs", "cas-clients"],
   },
   {
     slug: "publicite-generique-echoue-francophones-israel",
@@ -129,7 +132,7 @@ export const resourceArticles: ResourceArticle[] = [
         ],
       },
     ],
-    relatedLinks: ["marketing-digital-netanya", "marketing-digital-ashdod"],
+    relatedLinks: ["marketing-digital-netanya", "marketing-digital-ashdod", "generation-de-leads"],
   },
   {
     slug: "google-ads-ou-meta-ads-demarrer-israel",
@@ -160,7 +163,14 @@ export const resourceArticles: ResourceArticle[] = [
         ],
       },
     ],
-    relatedLinks: ["google-ads-tel-aviv", "meta-ads-tel-aviv", "cas-clients"],
+    relatedLinks: [
+      "google-ads-tel-aviv",
+      "meta-ads-tel-aviv",
+      "marketing-digital-avocats",
+      "marketing-digital-dentistes",
+      "marketing-digital-immobilier",
+      "cas-clients",
+    ],
   },
   {
     slug: "erreurs-cout-par-lead-petite-entreprise-israel",
@@ -202,6 +212,6 @@ export const resourceArticles: ResourceArticle[] = [
         ],
       },
     ],
-    relatedLinks: ["cas-clients", "marketing-digital-tel-aviv"],
+    relatedLinks: ["generation-de-leads", "cas-clients", "marketing-digital-tel-aviv"],
   },
 ];

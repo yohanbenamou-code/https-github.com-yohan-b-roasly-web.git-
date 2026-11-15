@@ -2,7 +2,28 @@ import Link from "next/link";
 import type { SiteContent } from "@/lib/content/types";
 import type { Locale } from "@/lib/i18n";
 import { serviceLinks, groupServiceLinks } from "@/lib/content/serviceLinks";
+import { resourceArticles } from "@/lib/content/resources";
 import Reveal from "./Reveal";
+
+function LinkCard({ href, label, delay }: { href: string; label: string; delay: number }) {
+  return (
+    <Reveal as="li" delay={delay}>
+      <Link
+        href={href}
+        className="group flex h-full items-center justify-between gap-3 rounded-card border border-line bg-paper-raised px-5 py-4 text-sm font-medium text-ink/75 transition-colors hover:border-blue/30 hover:text-ink"
+      >
+        {label}
+        <svg
+          viewBox="0 0 20 20"
+          className="h-4 w-4 shrink-0 text-ink/30 transition-transform group-hover:translate-x-0.5 group-hover:text-blue rtl:rotate-180 rtl:group-hover:-translate-x-0.5"
+          fill="none"
+        >
+          <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </Link>
+    </Reveal>
+  );
+}
 
 export default function SeoLinks({
   content,
@@ -41,25 +62,27 @@ export default function SeoLinks({
             )}
             <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {group.links.map((link, i) => (
-                <Reveal key={link.href} as="li" delay={i * 40}>
-                  <Link
-                    href={`/${locale}/${link.href}`}
-                    className="group flex items-center justify-between gap-3 rounded-card border border-line bg-paper-raised px-5 py-4 text-sm font-medium text-ink/75 transition-colors hover:border-blue/30 hover:text-ink"
-                  >
-                    {link.label}
-                    <svg
-                      viewBox="0 0 20 20"
-                      className="h-4 w-4 shrink-0 text-ink/30 transition-transform group-hover:translate-x-0.5 group-hover:text-blue rtl:rotate-180 rtl:group-hover:-translate-x-0.5"
-                      fill="none"
-                    >
-                      <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </Link>
-                </Reveal>
+                <LinkCard key={link.href} href={`/${locale}/${link.href}`} label={link.label} delay={i * 40} />
               ))}
             </ul>
           </div>
         ))}
+
+        {locale === "fr" && (
+          <div className="mt-10">
+            <p className="font-mono text-[11px] uppercase tracking-kicker text-ink/45">Guides pratiques</p>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {resourceArticles.map((article, i) => (
+                <LinkCard
+                  key={article.slug}
+                  href={`/${locale}/ressources/${article.slug}`}
+                  label={article.title}
+                  delay={i * 40}
+                />
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
     </section>
   );
