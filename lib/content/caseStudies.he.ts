@@ -9,7 +9,7 @@ export const caseStudiesHe: CaseStudiesContent = {
   intro:
     "תקציב שהושקע, לידים שהתקבלו ועלות לליד: בכל מקרה אנחנו מראים מה הקמפיין הניב, איפה הייתה הבעיה ומה כיוונו.",
   disclaimer:
-    "תוצאות מקמפיינים אמיתיים שנוהלו על ידי הצוות שלנו. המספרים מעוגלים, שמות הלקוחות מושמטים או מפורסמים באישורם. המטבעות הם של חשבונות הפרסום הרלוונטיים.",
+    "תוצאות מקמפיינים אמיתיים שנוהלו על ידי הצוות שלנו. המספרים מעוגלים, שמות הלקוחות מושמטים. המטבעות הם של חשבונות הפרסום הרלוונטיים.",
   overview: [
     { value: "6", label: "תחומי פעילות" },
     { value: "8,300+", label: "לידים בשישה המקרים האלה" },
@@ -78,7 +78,7 @@ export const caseStudiesHe: CaseStudiesContent = {
     {
       id: "nadlan",
       sector: "נדל\"ן, פרויקט חדש",
-      client: "Uplife",
+      client: "",
       market: "ישראל",
       timeframe: "כמה שבועות",
       platforms: ["Meta Ads"],
@@ -153,7 +153,7 @@ export const caseStudiesHe: CaseStudiesContent = {
     {
       id: "ecommerce-briut",
       sector: "איקומרס בריאות, התקן נגד נחירות",
-      client: "Noctalis",
+      client: "",
       market: "ישראל",
       timeframe: "30 יום",
       platforms: ["Meta Ads"],

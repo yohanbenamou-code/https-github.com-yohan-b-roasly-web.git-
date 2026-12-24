@@ -1,3 +1,5 @@
+import ArticleArt from "@/components/ArticleArt";
+import { articleExtras } from "@/lib/content/resourceVisuals";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -70,11 +72,14 @@ export default async function RessourcesPage({
             <ul className="space-y-6">
               {resourceArticles.map((article) => (
                 <li key={article.slug} className="rounded-card border border-ink/10 bg-paper-raised p-6">
-                  <Link href={`/${locale}/${path}/${article.slug}`} className="group">
-                    <h2 className="font-display text-xl font-bold text-ink group-hover:text-signal">
-                      {article.title}
-                    </h2>
-                    <p className="mt-2 text-sm leading-relaxed text-ink/65">{article.metaDescription}</p>
+                  <Link href={`/${locale}/${path}/${article.slug}`} className="group grid items-center gap-5 sm:grid-cols-[10rem_1fr]">
+                    {articleExtras[article.slug] && <ArticleArt kind={articleExtras[article.slug].art} />}
+                    <div>
+                      <h2 className="font-display text-xl font-bold text-ink group-hover:text-signal">
+                        {article.title}
+                      </h2>
+                      <p className="mt-2 text-sm leading-relaxed text-ink/65">{article.metaDescription}</p>
+                    </div>
                   </Link>
                 </li>
               ))}

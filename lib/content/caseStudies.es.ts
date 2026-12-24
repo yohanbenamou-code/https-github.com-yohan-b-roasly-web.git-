@@ -9,7 +9,7 @@ export const caseStudiesEs: CaseStudiesContent = {
   intro:
     "Presupuesto invertido, leads obtenidos y coste por lead: en cada caso mostramos lo que produjo la campaña, qué problema había y qué ajustamos.",
   disclaimer:
-    "Resultados de campañas reales gestionadas por nuestro equipo. Cifras redondeadas, nombres de clientes omitidos o publicados con su acuerdo. Las divisas son las de las cuentas publicitarias correspondientes.",
+    "Resultados de campañas reales gestionadas por nuestro equipo. Cifras redondeadas, nombres de clientes omitidos. Las divisas son las de las cuentas publicitarias correspondientes.",
   overview: [
     { value: "6", label: "sectores de actividad" },
     { value: "8.300+", label: "leads generados en estos seis casos" },
@@ -78,7 +78,7 @@ export const caseStudiesEs: CaseStudiesContent = {
     {
       id: "inmobiliaria",
       sector: "Inmobiliaria, promoción nueva",
-      client: "Uplife",
+      client: "",
       market: "Israel",
       timeframe: "Unas semanas",
       platforms: ["Meta Ads"],
@@ -154,7 +154,7 @@ export const caseStudiesEs: CaseStudiesContent = {
     {
       id: "ecommerce-salud",
       sector: "E-commerce de salud, ortesis antironquidos",
-      client: "Noctalis",
+      client: "",
       market: "Israel",
       timeframe: "30 días",
       platforms: ["Meta Ads"],
