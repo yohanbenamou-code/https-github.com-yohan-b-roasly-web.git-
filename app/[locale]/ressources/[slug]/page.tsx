@@ -128,6 +128,23 @@ export default async function ResourceArticlePage({
           </section>
         )}
 
+        <section className="bg-paper">
+          <div className="mx-auto max-w-3xl px-6 py-12">
+            <p className="font-mono text-xs uppercase tracking-kicker text-ink/50">Autres guides</p>
+            <ul className="mt-4 space-y-3">
+              {resourceArticles
+                .filter((other) => other.slug !== article.slug)
+                .map((other) => (
+                  <li key={other.slug}>
+                    <Link href={`/${locale}/ressources/${other.slug}`} className="text-base text-ink/70 transition-colors hover:text-ink">
+                      {other.title}
+                    </Link>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        </section>
+
         <FinalCta content={content} />
       </main>
       <Footer locale={locale} content={content} />

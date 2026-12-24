@@ -3,6 +3,7 @@ import { contact } from "@/lib/content";
 import { locales, type Locale } from "@/lib/i18n";
 import { groupServiceLinks } from "@/lib/content/serviceLinks";
 import Link from "next/link";
+import { resourceArticles } from "@/lib/content/resources";
 import Logo from "./Logo";
 
 export default function Footer({
@@ -82,6 +83,21 @@ export default function Footer({
             ))}
           </nav>
         </div>
+
+        {locale === "fr" && (
+          <nav aria-label="Guides pratiques" className="mt-12 border-t border-white/10 pt-8">
+            <p className="font-mono text-[11px] uppercase tracking-kicker text-paper/35">Guides pratiques</p>
+            <ul className="mt-4 grid gap-x-8 gap-y-2.5 sm:grid-cols-2">
+              {resourceArticles.map((article) => (
+                <li key={article.slug}>
+                  <Link href={`/fr/ressources/${article.slug}`} className="text-sm text-paper/55 transition-colors hover:text-paper">
+                    {article.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
 
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-paper/40 sm:flex-row sm:items-center sm:justify-between">
           <p>{content.footer.copyright}</p>
