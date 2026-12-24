@@ -58,7 +58,7 @@ export default async function ResourceArticlePage({
     headline: article.title,
     description: article.metaDescription,
     datePublished: article.publishedDate,
-    dateModified: article.publishedDate,
+    dateModified: article.updatedDate ?? article.publishedDate,
     author: { "@id": `${siteUrl}/#organization` },
     publisher: { "@id": `${siteUrl}/#organization` },
     mainEntityOfPage: url,
@@ -100,6 +100,17 @@ export default async function ResourceArticlePage({
                       {paragraph}
                     </p>
                   ))}
+                  {section.list &&
+                    (() => {
+                      const List = section.list.ordered ? "ol" : "ul";
+                      return (
+                        <List className={`mt-3 space-y-2 pl-5 text-base leading-relaxed text-ink/70 ${section.list.ordered ? "list-decimal" : "list-disc"}`}>
+                          {section.list.items.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </List>
+                      );
+                    })()}
                 </div>
               ))}
             </div>
