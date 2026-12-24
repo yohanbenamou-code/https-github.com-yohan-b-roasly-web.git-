@@ -111,15 +111,15 @@ export const resourceArticles: ResourceArticle[] = [
       {
         heading: "Exemple en Israël : 305 leads en 30 jours",
         paragraphs: [
-          "Pour Noctalis, une orthèse anti-ronflement vendue en Israël, nos campagnes Meta Ads ont généré 305 leads en 30 jours, pour environ 6 080 ₪ dépensés, soit 20 ₪ par lead.",
+          "Pour un e-commerce santé en Israël, nos campagnes Meta Ads ont généré 305 leads en 30 jours, pour environ 6 080 ₪ dépensés, soit 20 ₪ par lead.",
           "Le volume a été multiplié par 2,5 après les premières itérations créatives : les visuels au-dessus du coût cible ont été coupés et les meilleurs déclinés en variantes.",
           "Il s'agit d'une campagne précise : un résultat passé ne garantit pas le vôtre. Le détail est sur la page Cas clients.",
         ],
       },
       {
-        heading: "Exemple en Israël : Holy Lands, les premières semaines",
+        heading: "Exemple en Israël : investissement foncier, les premières semaines",
         paragraphs: [
-          "Holy Lands propose un investissement foncier à Kiryat Ata. La campagne Meta Ads en hébreu, diffusée en Israël, a été lancée le 7 décembre 2026.",
+          "Pour une société d'investissement foncier, la campagne Meta Ads en hébreu, diffusée en Israël, a été lancée le 7 décembre 2026.",
           "Au 24 décembre : 49 demandes via formulaire pour environ 2 200 ₪ dépensés, soit environ 45 ₪ par demande. Ce sont des chiffres de démarrage, sur lesquels l'optimisation continue.",
           "Il s'agit de campagnes précises, chiffres arrondis au 24 décembre 2026 : ils ne garantissent pas vos résultats.",
         ],
@@ -204,7 +204,7 @@ export const resourceArticles: ResourceArticle[] = [
       {
         heading: "Exemple en Israël : un système complet",
         paragraphs: [
-          "Pour le programme immobilier neuf d'Uplife, la landing page, le formulaire de qualification, le CRM et les campagnes Meta Ads fonctionnaient ensemble. Seules les demandes prêtes à visiter remontaient à l'équipe commerciale.",
+          "Pour un programme immobilier neuf en Israël, la landing page, le formulaire de qualification, le CRM et les campagnes Meta Ads fonctionnaient ensemble. Seules les demandes prêtes à visiter remontaient à l'équipe commerciale.",
           "Résultat : environ 200 leads qualifiés pour 1 717 ₪ dépensés, soit 8,76 ₪ par lead.",
           "Il s'agit d'une campagne précise : un résultat passé ne garantit pas le vôtre. Le détail est sur la page Cas clients.",
         ],
@@ -290,9 +290,9 @@ export const resourceArticles: ResourceArticle[] = [
         ],
       },
       {
-        heading: "Exemple : BH Nadlan, de l'immobilier en Israël expliqué en français",
+        heading: "Exemple : l'immobilier en Israël expliqué en français",
         paragraphs: [
-          "BH Nadlan accompagne des francophones dans l'achat immobilier en Israël. Les campagnes Meta Ads de génération de leads sont rédigées en français et diffusées en France : des annonces sur des biens précis à Jérusalem ou Tel Aviv, des extraits de podcast sur les questions d'achat, et un rappel en français.",
+          "Pour un acteur de l'immobilier qui accompagne des francophones dans leur achat en Israël, les campagnes Meta Ads de génération de leads sont rédigées en français et diffusées en France : des annonces sur des biens précis, des extraits de podcast sur les questions d'achat, et un rappel en français.",
           "Depuis le 21 octobre 2026 : plus de 300 demandes via les formulaires Meta, pour environ 4 000 ₪ dépensés, soit environ 12 ₪ par demande.",
           "Il s'agit de campagnes précises, chiffres arrondis au 24 décembre 2026 : ils ne garantissent pas vos résultats.",
         ],
@@ -411,7 +411,7 @@ export const resourceArticles: ResourceArticle[] = [
       {
         heading: "Exemple en Israël : séparer par intention",
         paragraphs: [
-          "Pour le programme immobilier neuf d'Uplife, nous avons séparé les campagnes Meta Ads par intention d'achat. Le coût par lead allait de 6,20 ₪ (retargeting des visiteurs) à 8,10 ₪ (investisseurs), 9,40 ₪ (primo-accédants) et 9,80 ₪ (familles).",
+          "Pour un programme immobilier neuf en Israël, nous avons séparé les campagnes Meta Ads par intention d'achat. Le coût par lead allait de 6,20 ₪ (retargeting des visiteurs) à 8,10 ₪ (investisseurs), 9,40 ₪ (primo-accédants) et 9,80 ₪ (familles).",
           "Au total : environ 200 leads qualifiés pour 1 717 ₪ dépensés. Sans cette séparation, ces écarts n'auraient pas été visibles.",
           "Il s'agit d'une campagne précise : un résultat passé ne garantit pas le vôtre. Le détail est sur la page Cas clients.",
         ],
@@ -489,7 +489,7 @@ export const resourceArticles: ResourceArticle[] = [
       {
         heading: "Exemple en Israël : tester plusieurs messages",
         paragraphs: [
-          "Pour Noctalis, un produit de santé lancé auprès du grand public en Israël, plusieurs angles ont été testés en parallèle avec Meta Ads. Le témoignage de couple a produit des leads à 17 ₪, le carrousel produit à 25 ₪.",
+          "Pour un e-commerce santé en Israël, plusieurs angles ont été testés en parallèle avec Meta Ads. Le témoignage de couple a produit des leads à 17 ₪, le carrousel produit à 25 ₪.",
           "Chaque demande était rappelée sous 2 heures avec un script de qualification. Au total : 305 leads en 30 jours.",
           "Il s'agit d'une campagne précise : un résultat passé ne garantit pas le vôtre. Le détail est sur la page Cas clients.",
         ],
